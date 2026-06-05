@@ -4,4 +4,4 @@ Name: Raicha Adamou
 
 Introduction to Artificial Intelligence
 
-This repository contains Lab 0 exercises and setup files.
+This repository contains Lab 0 exercises
