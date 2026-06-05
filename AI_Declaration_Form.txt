@@ -1,0 +1,11 @@
+AI DECLARATION FORM
+
+Name: Raicha Adamou  
+Course: Introduction to Artificial Intelligence  
+Lab: Lab 0  
+
+Declaration:
+
+I hereby declare that I used AI tools (ChatGPT) to assist me during this lab. The AI was used to help me understand concepts, debug errors, and guide me through Python, NumPy, Pandas, and GitHub setup.
+
+I confirm that I understood the solutions provided and I was able to execute and modify the code on my own in Google Colab. All work submitted reflects my understanding of the material covered in this lab.
